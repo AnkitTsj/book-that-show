@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+/npm-debug.log*
+
+# Next.js build cache
+.next/
+out/
+build/
+
+# Environment variables and sensitive credentials
+.env
+.env.local
+.env.production
+.env.development
+
+# OS files
+.DS_Store
+Thumbs.db
